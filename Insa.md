@@ -1,81 +1,24 @@
-## # Prerequisites
+# Local Aid Management System (LAMS) - Installation Guide
 
-Before installing, make sure you have the following installed:
+This guide will help you set up and run the **Local Aid Management System (LAMS)** project on your local machine.
 
-* Node.js (v14 or above)
+---
 
-* MongoDB (local installation or Atlas cloud)
+## Prerequisites
 
-* Git (for cloning the repository)
+Before installing LAMS, make sure you have the following installed:
 
-* Code Editor (VS Code recommended)
+* [Node.js](https://nodejs.org/) (v18 or above)
+* [npm](https://www.npmjs.com/) (comes with Node.js)
+* [MongoDB](https://www.mongodb.com/) (community server or Atlas cloud instance)
+* Git (optional, for cloning the repository)
 
-## Clone the Repository
-*git clone https://github.com/Abhinav4477/LAMS.git
-* cd LAMS
+---
 
-## Backend Setup
+## Step 1: Clone the Repository
 
-1. Navigate to the backend folder:
+Clone the project repository using Git:
 
-**cd backend**
-
-
-
-
-Install dependencies:
-
-npm install
-
-
-Set up environment variables:
-
-Create a .env file in the backend folder.
-
-Add the following variables:
-
-MONGO_URI=<Your MongoDB connection string>
-JWT_SECRET=<Your JWT secret key>
-PAYMENT_API_KEY=<Your payment gateway key, if used>
-
-
-Start the backend server:
-
-npm run server
-
-
-The backend will run on http://localhost:5000.
-
-Frontend Setup
-
-Open a new terminal and navigate to the frontend folder:
-
-cd frontend
-
-
-Install dependencies:
-
-npm install
-
-
-Start the frontend server:
-
-npm start
-
-
-The frontend will run on http://localhost:3000.
-
-Accessing the Application
-
-Open your browser and go to http://localhost:3000.
-
-You can now register as a User, Service Provider, or Admin and start using LAMS.
-
-Optional Configuration
-
-Admin Panel: Default admin credentials can be added manually in the database for first-time login.
-
-Payment Gateway: Configure keys in the .env file to enable payment functionality.
-
-💡 Tip: Make sure MongoDB is running before starting the backend. Use Postman to test API endpoints if needed.
-***
+```bash
+git clone https://github.com/Abhinav4477/LAMS.git
+cd LAMS
