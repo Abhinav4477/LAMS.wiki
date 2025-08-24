@@ -22,6 +22,8 @@ Clone the project repository using Git:
 ```bash
 git clone https://github.com/Abhinav4477/LAMS.git
 cd LAMS
+
+
 ## Step 2: Install Backend Dependencies
 
 Navigate to the backend folder and install dependencies:
